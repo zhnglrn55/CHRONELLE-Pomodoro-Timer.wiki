@@ -1,0 +1,1 @@
+Chronelle can be hosted as a static website, for example with GitHub Pages. For a site homepage, rename the HTML file to index.html, publish it from the repository’s Pages settings, and configure the deployed HTTPS URL as the Spotify redirect URI if Spotify is enabled.
